@@ -6,8 +6,6 @@ To display the timers to the user, these two data structures are then merged and
 
 This project is using the **Flask web framework** and also incorporates **Bootstrap 4** styling. **Nginx** is used as a Webserver, **Gunicorn** as a WSGI, hosted on an **EC2 Instance** and is using **MySQL RDS** on AWS.
 
-https://countpool.tesaluna.com/
-
 
 # Initial Setup
 We need to first set up a few environment variables for the project.
